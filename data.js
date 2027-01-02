@@ -86,7 +86,7 @@ window.EXHIBITIONS=[
     "sourceKey": "hyogo",
     "admission": {
       "status": "取得成功",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "sourceUrl": "https://www.artm.pref.hyogo.jp/exhibition/j_2610/index.html",
       "yen": 550
     }
@@ -148,11 +148,11 @@ window.EXHIBITIONS=[
     "url": "https://nakka-art.jp/exhibition-post/daiei-ten2026/",
     "bg": "#c4d3d7",
     "fg": "#303b32",
-    "checkedAt": "2027-01-01",
+    "checkedAt": "2027-01-02",
     "sourceKey": "osaka",
     "admission": {
       "status": "取得成功",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "sourceUrl": "https://nakka-art.jp/exhibition-post/daiei-ten2026/",
       "yen": 2300
     }
@@ -188,11 +188,11 @@ window.EXHIBITIONS=[
     "url": "https://nakka-art.jp/exhibition-post/osaka-directory-dir14/",
     "bg": "#c4d3d7",
     "fg": "#303b32",
-    "checkedAt": "2027-01-01",
+    "checkedAt": "2027-01-02",
     "sourceKey": "osaka",
     "admission": {
       "status": "取得成功",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "sourceUrl": "https://nakka-art.jp/exhibition-post/osaka-directory-dir14/",
       "yen": 0
     }
@@ -208,11 +208,11 @@ window.EXHIBITIONS=[
     "url": "https://nakka-art.jp/exhibition-post/paving-the-way100/",
     "bg": "#c4d3d7",
     "fg": "#303b32",
-    "checkedAt": "2027-01-01",
+    "checkedAt": "2027-01-02",
     "sourceKey": "osaka",
     "admission": {
       "status": "取得成功",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "sourceUrl": "https://nakka-art.jp/exhibition-post/paving-the-way100/",
       "yen": 1900
     }
@@ -228,11 +228,11 @@ window.EXHIBITIONS=[
     "url": "https://nakka-art.jp/exhibition-post/osaka-directory-dir15/",
     "bg": "#c4d3d7",
     "fg": "#303b32",
-    "checkedAt": "2027-01-01",
+    "checkedAt": "2027-01-02",
     "sourceKey": "osaka",
     "admission": {
       "status": "取得成功",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "sourceUrl": "https://nakka-art.jp/exhibition-post/osaka-directory-dir15/",
       "yen": 0
     }
@@ -248,11 +248,11 @@ window.EXHIBITIONS=[
     "url": "https://www.kyohaku.go.jp/jp/exhibitions/special/2027_shimadzu/",
     "bg": "#d9cbb5",
     "fg": "#303b32",
-    "checkedAt": "2027-01-01",
+    "checkedAt": "2027-01-02",
     "sourceKey": "kyohaku",
     "admission": {
       "status": "確認できず",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "sourceUrl": "https://www.kyohaku.go.jp/jp/exhibitions/special/2027_shimadzu/"
     }
   },
@@ -267,7 +267,7 @@ window.EXHIBITIONS=[
     "url": "https://www.kyohaku.go.jp/jp/exhibitions/feature/b/2026_sheep/",
     "bg": "#d9cbb5",
     "fg": "#303b32",
-    "checkedAt": "2027-01-01",
+    "checkedAt": "2027-01-02",
     "sourceKey": "kyohaku"
   },
   {
@@ -281,7 +281,7 @@ window.EXHIBITIONS=[
     "url": "https://www.kyohaku.go.jp/jp/exhibitions/feature/b/2026_tea/",
     "bg": "#d9cbb5",
     "fg": "#303b32",
-    "checkedAt": "2027-01-01",
+    "checkedAt": "2027-01-02",
     "sourceKey": "kyohaku"
   },
   {
@@ -295,7 +295,7 @@ window.EXHIBITIONS=[
     "url": "https://www.kyohaku.go.jp/jp/exhibitions/feature/b/2027_hina/",
     "bg": "#d9cbb5",
     "fg": "#303b32",
-    "checkedAt": "2027-01-01",
+    "checkedAt": "2027-01-02",
     "sourceKey": "kyohaku"
   },
   {
@@ -306,10 +306,10 @@ window.EXHIBITIONS=[
     "region": "京都",
     "start": "2026-12-22",
     "end": "2027-01-24",
-    "url": "https://www.kyohaku.go.jp/jp/exhibitions/collection/2027/01/?date=01#Theme6570-01",
+    "url": "https://www.kyohaku.go.jp/jp/exhibitions/collection/2027/01/?date=02#Theme6570-02",
     "bg": "#d9cbb5",
     "fg": "#303b32",
-    "checkedAt": "2027-01-01",
+    "checkedAt": "2027-01-02",
     "sourceKey": "kyohaku"
   },
   {
@@ -320,10 +320,10 @@ window.EXHIBITIONS=[
     "region": "京都",
     "start": "2026-12-22",
     "end": "2027-01-24",
-    "url": "https://www.kyohaku.go.jp/jp/exhibitions/collection/2027/01/?date=01#Theme6573-01",
+    "url": "https://www.kyohaku.go.jp/jp/exhibitions/collection/2027/01/?date=02#Theme6573-02",
     "bg": "#d9cbb5",
     "fg": "#303b32",
-    "checkedAt": "2027-01-01",
+    "checkedAt": "2027-01-02",
     "sourceKey": "kyohaku"
   },
   {
@@ -334,10 +334,10 @@ window.EXHIBITIONS=[
     "region": "京都",
     "start": "2026-12-22",
     "end": "2027-01-24",
-    "url": "https://www.kyohaku.go.jp/jp/exhibitions/collection/2027/01/?date=01#Theme6583-01",
+    "url": "https://www.kyohaku.go.jp/jp/exhibitions/collection/2027/01/?date=02#Theme6583-02",
     "bg": "#d9cbb5",
     "fg": "#303b32",
-    "checkedAt": "2027-01-01",
+    "checkedAt": "2027-01-02",
     "sourceKey": "kyohaku"
   },
   {
@@ -348,10 +348,10 @@ window.EXHIBITIONS=[
     "region": "京都",
     "start": "2026-12-22",
     "end": "2027-01-31",
-    "url": "https://www.kyohaku.go.jp/jp/exhibitions/collection/2027/01/?date=01#Theme6586-01",
+    "url": "https://www.kyohaku.go.jp/jp/exhibitions/collection/2027/01/?date=02#Theme6586-02",
     "bg": "#d9cbb5",
     "fg": "#303b32",
-    "checkedAt": "2027-01-01",
+    "checkedAt": "2027-01-02",
     "sourceKey": "kyohaku"
   },
   {
@@ -362,10 +362,10 @@ window.EXHIBITIONS=[
     "region": "京都",
     "start": "2026-12-22",
     "end": "2027-02-07",
-    "url": "https://www.kyohaku.go.jp/jp/exhibitions/collection/2027/01/?date=01#Theme6575-01",
+    "url": "https://www.kyohaku.go.jp/jp/exhibitions/collection/2027/01/?date=02#Theme6575-02",
     "bg": "#d9cbb5",
     "fg": "#303b32",
-    "checkedAt": "2027-01-01",
+    "checkedAt": "2027-01-02",
     "sourceKey": "kyohaku"
   },
   {
@@ -376,10 +376,10 @@ window.EXHIBITIONS=[
     "region": "京都",
     "start": "2026-12-22",
     "end": "2027-02-07",
-    "url": "https://www.kyohaku.go.jp/jp/exhibitions/collection/2027/01/?date=01#Theme6580-01",
+    "url": "https://www.kyohaku.go.jp/jp/exhibitions/collection/2027/01/?date=02#Theme6580-02",
     "bg": "#d9cbb5",
     "fg": "#303b32",
-    "checkedAt": "2027-01-01",
+    "checkedAt": "2027-01-02",
     "sourceKey": "kyohaku"
   },
   {
@@ -390,10 +390,10 @@ window.EXHIBITIONS=[
     "region": "京都",
     "start": "2026-12-22",
     "end": "2027-02-07",
-    "url": "https://www.kyohaku.go.jp/jp/exhibitions/collection/2027/01/?date=01#Theme6587-01",
+    "url": "https://www.kyohaku.go.jp/jp/exhibitions/collection/2027/01/?date=02#Theme6587-02",
     "bg": "#d9cbb5",
     "fg": "#303b32",
-    "checkedAt": "2027-01-01",
+    "checkedAt": "2027-01-02",
     "sourceKey": "kyohaku"
   },
   {
@@ -404,10 +404,10 @@ window.EXHIBITIONS=[
     "region": "京都",
     "start": "2026-12-22",
     "end": "2027-02-07",
-    "url": "https://www.kyohaku.go.jp/jp/exhibitions/collection/2027/01/?date=01#Theme6589-01",
+    "url": "https://www.kyohaku.go.jp/jp/exhibitions/collection/2027/01/?date=02#Theme6589-02",
     "bg": "#d9cbb5",
     "fg": "#303b32",
-    "checkedAt": "2027-01-01",
+    "checkedAt": "2027-01-02",
     "sourceKey": "kyohaku"
   },
   {
@@ -418,10 +418,10 @@ window.EXHIBITIONS=[
     "region": "京都",
     "start": "2026-12-22",
     "end": "2027-03-22",
-    "url": "https://www.kyohaku.go.jp/jp/exhibitions/collection/2027/01/?date=01#Theme6582-01",
+    "url": "https://www.kyohaku.go.jp/jp/exhibitions/collection/2027/01/?date=02#Theme6582-02",
     "bg": "#d9cbb5",
     "fg": "#303b32",
-    "checkedAt": "2027-01-01",
+    "checkedAt": "2027-01-02",
     "sourceKey": "kyohaku"
   },
   {
@@ -435,7 +435,7 @@ window.EXHIBITIONS=[
     "url": "https://www.kyohaku.go.jp/jp/exhibitions/collection/2027/01/?date=02#Theme6568-02",
     "bg": "#d9cbb5",
     "fg": "#303b32",
-    "checkedAt": "2027-01-01",
+    "checkedAt": "2027-01-02",
     "sourceKey": "kyohaku"
   },
   {
@@ -449,7 +449,7 @@ window.EXHIBITIONS=[
     "url": "https://www.kyohaku.go.jp/jp/exhibitions/collection/2027/01/?date=02#Theme6569-02",
     "bg": "#d9cbb5",
     "fg": "#303b32",
-    "checkedAt": "2027-01-01",
+    "checkedAt": "2027-01-02",
     "sourceKey": "kyohaku"
   },
   {
@@ -463,7 +463,7 @@ window.EXHIBITIONS=[
     "url": "https://www.kyohaku.go.jp/jp/exhibitions/collection/2027/01/?date=26#Theme6571-26",
     "bg": "#d9cbb5",
     "fg": "#303b32",
-    "checkedAt": "2027-01-01",
+    "checkedAt": "2027-01-02",
     "sourceKey": "kyohaku"
   },
   {
@@ -477,7 +477,7 @@ window.EXHIBITIONS=[
     "url": "https://www.kyohaku.go.jp/jp/exhibitions/collection/2027/01/?date=26#Theme6574-26",
     "bg": "#d9cbb5",
     "fg": "#303b32",
-    "checkedAt": "2027-01-01",
+    "checkedAt": "2027-01-02",
     "sourceKey": "kyohaku"
   },
   {
@@ -505,7 +505,7 @@ window.EXHIBITIONS=[
     "url": "https://www.kyohaku.go.jp/jp/exhibitions/collection/2027/02/?date=09#Theme6576-09",
     "bg": "#d9cbb5",
     "fg": "#303b32",
-    "checkedAt": "2027-01-01",
+    "checkedAt": "2027-01-02",
     "sourceKey": "kyohaku"
   },
   {
@@ -519,7 +519,7 @@ window.EXHIBITIONS=[
     "url": "https://www.kyohaku.go.jp/jp/exhibitions/collection/2027/02/?date=09#Theme6578-09",
     "bg": "#d9cbb5",
     "fg": "#303b32",
-    "checkedAt": "2027-01-01",
+    "checkedAt": "2027-01-02",
     "sourceKey": "kyohaku"
   },
   {
@@ -533,7 +533,7 @@ window.EXHIBITIONS=[
     "url": "https://www.kyohaku.go.jp/jp/exhibitions/collection/2027/02/?date=09#Theme6581-09",
     "bg": "#d9cbb5",
     "fg": "#303b32",
-    "checkedAt": "2027-01-01",
+    "checkedAt": "2027-01-02",
     "sourceKey": "kyohaku"
   },
   {
@@ -561,7 +561,7 @@ window.EXHIBITIONS=[
     "url": "https://www.kyohaku.go.jp/jp/exhibitions/collection/2027/02/?date=23#Theme6572-23",
     "bg": "#d9cbb5",
     "fg": "#303b32",
-    "checkedAt": "2027-01-01",
+    "checkedAt": "2027-01-02",
     "sourceKey": "kyohaku"
   },
   {
@@ -679,11 +679,11 @@ window.EXHIBITIONS=[
     "url": "https://www.kobecitymuseum.jp/exhibition/detail?exhibition=397",
     "bg": "#c6cdbb",
     "fg": "#303b32",
-    "checkedAt": "2027-01-01",
+    "checkedAt": "2027-01-02",
     "sourceKey": "kobe",
     "admission": {
       "status": "確認できず",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "sourceUrl": "https://www.kobecitymuseum.jp/exhibition/detail?exhibition=397"
     }
   },
@@ -754,7 +754,7 @@ window.EXHIBITIONS=[
     "url": "https://www.kyohaku.go.jp/jp/exhibitions/collection/2027/01/?date=26#Theme6584-26",
     "bg": "#d9cbb5",
     "fg": "#303b32",
-    "checkedAt": "2027-01-01",
+    "checkedAt": "2027-01-02",
     "sourceKey": "kyohaku"
   },
   {
@@ -768,7 +768,7 @@ window.EXHIBITIONS=[
     "url": "https://www.kyohaku.go.jp/jp/exhibitions/collection/2027/02/?date=10#Theme6588-10",
     "bg": "#d9cbb5",
     "fg": "#303b32",
-    "checkedAt": "2027-01-01",
+    "checkedAt": "2027-01-02",
     "sourceKey": "kyohaku"
   },
   {
@@ -782,7 +782,7 @@ window.EXHIBITIONS=[
     "url": "https://www.kyohaku.go.jp/jp/exhibitions/collection/2027/02/?date=23#Theme6579-23",
     "bg": "#d9cbb5",
     "fg": "#303b32",
-    "checkedAt": "2027-01-01",
+    "checkedAt": "2027-01-02",
     "sourceKey": "kyohaku"
   },
   {
@@ -796,11 +796,11 @@ window.EXHIBITIONS=[
     "url": "https://nakka-art.jp/exhibition-post/turner2027/",
     "bg": "#c4d3d7",
     "fg": "#303b32",
-    "checkedAt": "2027-01-01",
+    "checkedAt": "2027-01-02",
     "sourceKey": "osaka",
     "admission": {
       "status": "取得成功",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "sourceUrl": "https://nakka-art.jp/exhibition-post/turner2027/",
       "yen": 2300
     }
@@ -816,13 +816,13 @@ window.EXHIBITIONS=[
     "url": "https://www.kyohaku.go.jp/jp/exhibitions/special/2027_conservation/",
     "bg": "#d9cbb5",
     "fg": "#303b32",
-    "checkedAt": "2027-01-01",
+    "checkedAt": "2027-01-02",
     "sourceKey": "kyohaku",
     "admission": {
       "status": "確認できず",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "sourceUrl": "https://www.kyohaku.go.jp/jp/exhibitions/special/2027_conservation/"
     }
   }
 ];
-window.COLLECTION_STATUS={"checkedAt": "2027-01-01T01:56:12.140413+00:00", "sources": [{"museum": "兵庫県立美術館", "status": "取得失敗・既存情報を維持", "error": "HTTP Error 503: Service Unavailable"}, {"museum": "大阪中之島美術館", "status": "取得成功", "count": 5}, {"museum": "京都国立博物館", "status": "取得成功", "count": 27}, {"museum": "アサヒグループ大山崎山荘美術館", "status": "取得失敗・既存情報を維持", "error": "HTTP Error 404: Not Found"}, {"museum": "神戸市立博物館", "status": "取得成功", "count": 1}, {"museum": "京都市京セラ美術館・国立西洋美術館", "status": "手動確認分を掲載・自動更新対象外"}], "admission": {"取得成功": 6, "確認できず": 3, "取得失敗": 0}};
+window.COLLECTION_STATUS={"checkedAt": "2027-01-02T02:00:26.474117+00:00", "sources": [{"museum": "兵庫県立美術館", "status": "取得失敗・既存情報を維持", "error": "HTTP Error 503: Service Unavailable"}, {"museum": "大阪中之島美術館", "status": "取得成功", "count": 5}, {"museum": "京都国立博物館", "status": "取得成功", "count": 27}, {"museum": "アサヒグループ大山崎山荘美術館", "status": "取得失敗・既存情報を維持", "error": "HTTP Error 404: Not Found"}, {"museum": "神戸市立博物館", "status": "取得成功", "count": 1}, {"museum": "京都市京セラ美術館・国立西洋美術館", "status": "手動確認分を掲載・自動更新対象外"}], "admission": {"取得成功": 6, "確認できず": 3, "取得失敗": 0}};
